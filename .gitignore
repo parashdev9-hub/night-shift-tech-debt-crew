@@ -1,4 +1,6 @@
 .env
+file
+.env.example
 node_modules/
 state/
 dist/
